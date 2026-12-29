@@ -46,7 +46,7 @@ Alfred 工作流需要 Powerpack。请自己创建工作流，不要直接导入
 
 1. 打开 Alfred Preferences → Workflows，新建一个空白 workflow。
 2. 添加 **Inputs → Script Filter**：
-   - Keyword：`rd280`
+   - Keyword：`rd`
    - 勾选 **with space**
    - Argument：选 **Argument Optional**
    - Language：`/bin/bash`
@@ -98,7 +98,7 @@ printf '{"items":[%s]}' "$items"
 
 5. 把 Script Filter 连到 Run Script。
 
-之后在 Alfred 输入 `rd280`，再选择 `toggle`、`theme` 等命令即可。
+之后在 Alfred 输入 `rd`，再选择 `toggle`、`theme` 等命令即可。
 
 ![Alfred 工作流](docs/alfred.png)
 

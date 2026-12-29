@@ -46,7 +46,7 @@ Alfred workflows need the Powerpack. Create your own workflow instead of importi
 
 1. Open Alfred Preferences → Workflows, then create a blank workflow.
 2. Add **Inputs → Script Filter**:
-   - Keyword: `rd280`
+   - Keyword: `rd`
    - Enable **with space**
    - Argument: **Argument Optional**
    - Language: `/bin/bash`
