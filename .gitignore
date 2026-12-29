@@ -1,0 +1,6 @@
+.moonhalo.state
+.moonhalo.state.lock
+.moonhalo.state.tmp
+.DS_Store
+*.alfredworkflow
+moonhalo
